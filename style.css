@@ -1,0 +1,183 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #171717;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 28px;
+}
+
+header h1 {
+    color: #e9b75a;
+    font-size: 38px;
+    letter-spacing: 4px;
+}
+
+header span {
+    color: white;
+}
+
+header p {
+    color: #bbb;
+    margin-top: 8px;
+}
+
+nav {
+    background: #292929;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e9b75a;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(90deg, #000d, #0004),
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600") center/cover;
+}
+
+.hero h2 {
+    font-size: 48px;
+    color: #f4c66c;
+    margin: 15px 0;
+}
+
+.hero p {
+    margin-bottom: 22px;
+}
+
+.tag {
+    letter-spacing: 3px;
+    color: #e9b75a;
+}
+
+.btn {
+    display: inline-block;
+    background: #d99d3d;
+    color: #171717;
+    padding: 13px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #e9b75a;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #bbb;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #292929;
+    width: 280px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.card h3 {
+    margin: 15px 0 8px;
+}
+
+.card p {
+    color: #bbb;
+    margin-bottom: 10px;
+}
+
+.card b {
+    color: #e9b75a;
+}
+
+.about {
+    background: #222;
+}
+
+.team {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.team div {
+    background: #333;
+    padding: 25px;
+    border-radius: 8px;
+    min-width: 190px;
+}
+
+.team p {
+    color: #bbb;
+    margin-top: 8px;
+}
+
+#contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #292929;
+    text-align: center;
+    padding: 20px;
+    color: #bbb;
+}
+
+@media(max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+}
